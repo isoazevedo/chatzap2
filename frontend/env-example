@@ -1,0 +1,5 @@
+
+NODE_ENV = production
+REACT_APP_BACKEND_URL = http://localhost:8005
+REACT_APP_NAME = E-Chat
+PORT=3005

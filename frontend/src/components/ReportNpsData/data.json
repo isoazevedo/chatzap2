@@ -1,0 +1,193 @@
+{
+    "classifications": [
+        {
+            "id": 6,
+            "description": "",
+            "contactId": 1,
+            "ticketId": 1,
+            "userId": 1,
+            "queueId": 2,
+            "whatsappId": 1,
+            "subCategoryClassificationId": 2,
+            "categoryClassificationId": 56,
+            "createdAt": "2023-07-10T22:46:21.000Z",
+            "updatedAt": "2023-07-10T22:46:21.000Z",
+            "queue": {
+                "id": 2,
+                "name": "✅ AGENDAMENTO DE PARTICULAR"
+            },
+            "user": {
+                "id": 1,
+                "name": "Administrador"
+            },
+            "whatsapp": {
+                "id": 1,
+                "name": "teste"
+            },
+            "subCategoryClassification": {
+                "id": 2,
+                "name": "1 sfdsfdds"
+            },
+            "categoryClassification": {
+                "id": 56,
+                "name": "Adrian"
+            }
+        },
+        {
+            "id": 5,
+            "description": "ykjyk",
+            "contactId": 1,
+            "ticketId": 1,
+            "userId": 1,
+            "queueId": null,
+            "whatsappId": 1,
+            "subCategoryClassificationId": 4,
+            "categoryClassificationId": 57,
+            "createdAt": "2023-07-10T20:36:53.000Z",
+            "updatedAt": "2023-07-10T20:36:53.000Z",
+            "queue": null,
+            "user": {
+                "id": 1,
+                "name": "Administrador"
+            },
+            "whatsapp": {
+                "id": 1,
+                "name": "teste"
+            },
+            "subCategoryClassification": {
+                "id": 4,
+                "name": "3.vzsdfsd"
+            },
+            "categoryClassification": {
+                "id": 57,
+                "name": "Alexie"
+            }
+        },
+        {
+            "id": 4,
+            "description": "asasds",
+            "contactId": 1,
+            "ticketId": 1,
+            "userId": 1,
+            "queueId": null,
+            "whatsappId": 1,
+            "subCategoryClassificationId": 3,
+            "categoryClassificationId": 92,
+            "createdAt": "2023-07-10T19:43:08.000Z",
+            "updatedAt": "2023-07-10T19:43:08.000Z",
+            "queue": null,
+            "user": {
+                "id": 1,
+                "name": "Administrador"
+            },
+            "whatsapp": {
+                "id": 1,
+                "name": "teste"
+            },
+            "subCategoryClassification": {
+                "id": 3,
+                "name": "2.dssdf"
+            },
+            "categoryClassification": {
+                "id": 92,
+                "name": "Allen"
+            }
+        },
+        {
+            "id": 3,
+            "description": "ops",
+            "contactId": 1,
+            "ticketId": 5,
+            "userId": 1,
+            "queueId": 1,
+            "whatsappId": 1,
+            "subCategoryClassificationId": 51,
+            "categoryClassificationId": 49,
+            "createdAt": "2023-07-10T18:03:40.000Z",
+            "updatedAt": "2023-07-10T18:03:40.000Z",
+            "queue": {
+                "id": 1,
+                "name": "✅ AGENDAMENTO DE SUS"
+            },
+            "user": {
+                "id": 1,
+                "name": "Administrador"
+            },
+            "whatsapp": {
+                "id": 1,
+                "name": "teste"
+            },
+            "subCategoryClassification": {
+                "id": 51,
+                "name": "Antonetta"
+            },
+            "categoryClassification": {
+                "id": 49,
+                "name": "Alvera"
+            }
+        },
+        {
+            "id": 2,
+            "description": "opaopa",
+            "contactId": 1,
+            "ticketId": 4,
+            "userId": 1,
+            "queueId": 1,
+            "whatsappId": 1,
+            "subCategoryClassificationId": 3,
+            "categoryClassificationId": 56,
+            "createdAt": "2023-07-10T17:59:56.000Z",
+            "updatedAt": "2023-07-10T17:59:56.000Z",
+            "queue": {
+                "id": 1,
+                "name": "✅ AGENDAMENTO DE SUS"
+            },
+            "user": {
+                "id": 1,
+                "name": "Administrador"
+            },
+            "whatsapp": {
+                "id": 1,
+                "name": "teste"
+            },
+            "subCategoryClassification": {
+                "id": 3,
+                "name": "2.dssdf"
+            },
+            "categoryClassification": {
+                "id": 56,
+                "name": "Adrian"
+            }
+        },
+        {
+            "id": 1,
+            "description": "Opajkdjas ",
+            "contactId": 1,
+            "ticketId": 1,
+            "userId": 1,
+            "queueId": null,
+            "whatsappId": 1,
+            "subCategoryClassificationId": 102,
+            "categoryClassificationId": 1,
+            "createdAt": "2023-07-10T13:05:48.000Z",
+            "updatedAt": "2023-07-10T13:05:48.000Z",
+            "queue": null,
+            "user": {
+                "id": 1,
+                "name": "Administrador"
+            },
+            "whatsapp": {
+                "id": 1,
+                "name": "teste"
+            },
+            "subCategoryClassification": {
+                "id": 102,
+                "name": "Annie"
+            },
+            "categoryClassification": {
+                "id": 1,
+                "name": "Teste"
+            }
+        }
+    ]
+}

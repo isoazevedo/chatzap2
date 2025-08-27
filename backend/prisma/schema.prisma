@@ -1,0 +1,31 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:../messageLogs/messageLogs.bd"
+}
+
+model MessageLog {
+  id          String   @id @default(uuid())
+  messageType String
+  jsonValue   String
+  logLevel    String
+  whatsappId  Int
+  ticketId    Int @default(0)
+  ticketUuid  String @default("")
+  remoteJid   String
+  fromMe      Boolean
+  messageId   String
+  body        String
+  timeInProcess Int @default(0)
+  logInfo       String @default("")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("messageLogs")
+}

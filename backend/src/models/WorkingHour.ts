@@ -1,0 +1,47 @@
+import {
+  Table,
+  Column,
+  CreatedAt,
+  UpdatedAt,
+  Model,
+  PrimaryKey,
+  AutoIncrement,
+  ForeignKey,
+  BelongsTo,
+} from "sequelize-typescript";
+import Expedient from "./Expedient";
+
+@Table
+class WorkingHour extends Model<WorkingHour> {
+  @PrimaryKey
+  @AutoIncrement
+  @Column
+  id: number;
+
+  @Column
+  type: string;
+
+  @Column
+  description: string;
+
+  @Column
+  startHour: Date;
+
+  @Column
+  endHour: Date;
+
+  @ForeignKey(() => Expedient)
+  @Column
+  expedientId: number;
+
+  @BelongsTo(() => Expedient)
+  expedient: Expedient;
+
+  @CreatedAt
+  createdAt: Date;
+
+  @UpdatedAt
+  updatedAt: Date;
+}
+
+export default WorkingHour;
